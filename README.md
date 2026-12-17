@@ -36,7 +36,7 @@ A set of Python tools that follow a small-business acquisition from first search
 
 | Project | What it does |
 | --- | --- |
-| [**LBO Quick Model**](https://github.com/uwaysm/lbo-quick-model) | Shows how a leveraged buyout of a small business is funded, how the debt is repaid, and what return the investor makes when it sells. |
+| [**LBO Quick Model**](https://github.com/uwaysm/lbo-quick-model) ✅ *Finished, with a narrated demo* | Shows how a leveraged buyout of a small business is funded, how the debt is repaid, and what return the investor makes when it sells. |
 | [**SME Valuation Toolkit**](https://github.com/uwaysm/sme-valuation-toolkit) | Values a small business several ways (discounted cash flow, earnings multiples and comparable companies) and shows the range in one chart. |
 | [**Three-Statement Forecast**](https://github.com/uwaysm/three-statement-forecast) | Builds a linked forecast of the income statement, balance sheet and cash flow, checks the numbers tie out, and compares downside, base and upside scenarios. |
 | [**Acquisition Debt Capacity Calculator**](https://github.com/uwaysm/debt-capacity-calculator) | Estimates how much debt a business acquisition can support, with repayment schedules, covenant headroom and stress tests. |
