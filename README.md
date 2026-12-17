@@ -22,7 +22,7 @@ Hi, I'm Uways 👋 I'm a Python developer who likes turning slow, manual analysi
 
 ## Featured projects
 
-A set of Python tools that follow a small-business acquisition from first search to diligence. **Every project is runs offline, with sample data and automated tests**, so anyone can try it without accounts or API keys.
+A set of Python tools that follow a small-business acquisition from first search to diligence. **Every project runs offline, with sample data and automated tests**, so anyone can try it without accounts or API keys.
 
 ### 🔎 Deal sourcing & screening
 
